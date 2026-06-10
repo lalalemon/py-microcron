@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "py-microcron"
+version = "0.1.0"
+description = "Lightweight Python cron scheduler for microservices with distributed locking and retry support"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{name = "lalalemon"}]
